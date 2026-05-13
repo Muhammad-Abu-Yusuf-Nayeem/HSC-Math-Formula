@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<!-- saved from url=(0044)file:///C:/Users/User/Downloads/preview.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>Image Gallery</title>
+
+<style>
+/* layout */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* button */
+.btn {
+    padding: 10px 15px;
+    border: none;
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+/* grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+/* image box */
+.img-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <button class="btn" onclick="downloadAll()">Download All Images</button>
+
+    <div class="grid" id="gallery"><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-1-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-2-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-3-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-4-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-5-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-6-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-7-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-8-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-9-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-10-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-11-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-12-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-13-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-14-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-15-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-16-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-17-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-18-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-19-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-20-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-21-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-22-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-23-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-24-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-25-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-26-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-27-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-28-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-29-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-30-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-31-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-32-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-33-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-34-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-35-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-36-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-37-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-38-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-39-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-40-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-41-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-42-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-43-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-44-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-45-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-46-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-47-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-48-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-49-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-50-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-51-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-52-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-53-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-54-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-55-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-56-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-57-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-58-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-59-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-60-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-61-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-62-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-63-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-64-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-65-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-66-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-67-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-68-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-69-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-70-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-71-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-72-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-73-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-74-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-75-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-76-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-77-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-78-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-79-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-80-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-81-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-82-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-83-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-84-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-85-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-86-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-87-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-88-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-89-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-90-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-91-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-92-2048.jpg"></div><div class="img-box"><img src="./Image Gallery_files/500-important-math-formulas-and-equations-93-2048.jpg"></div></div>
+
+</div>
+
+<script>
+// 🔹 Image links
+const images = [
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-1-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-2-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-3-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-4-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-5-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-6-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-7-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-8-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-9-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-10-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-11-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-12-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-13-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-14-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-15-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-16-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-17-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-18-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-19-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-20-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-21-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-22-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-23-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-24-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-25-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-26-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-27-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-28-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-29-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-30-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-31-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-32-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-33-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-34-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-35-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-36-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-37-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-38-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-39-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-40-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-41-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-42-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-43-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-44-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-45-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-46-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-47-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-48-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-49-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-50-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-51-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-52-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-53-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-54-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-55-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-56-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-57-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-58-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-59-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-60-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-61-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-62-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-63-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-64-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-65-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-66-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-67-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-68-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-69-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-70-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-71-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-72-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-73-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-74-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-75-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-76-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-77-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-78-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-79-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-80-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-81-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-82-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-83-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-84-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-85-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-86-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-87-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-88-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-89-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-90-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-91-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-92-2048.jpg",
+"https://image.slidesharecdn.com/500importantmathformulasandequations-160626154112/75/500-important-math-formulas-and-equations-93-2048.jpg"
+];
+
+// 🔹 load images into page
+const gallery = document.getElementById("gallery");
+
+images.forEach(src => {
+    const div = document.createElement("div");
+    div.className = "img-box";
+
+    const img = document.createElement("img");
+    img.src = src;
+
+    div.appendChild(img);
+    gallery.appendChild(div);
+});
+
+// 🔹 download single image helper
+function downloadImage(url, index) {
+    fetch(url)
+        .then(res => res.blob())
+        .then(blob => {
+            const a = document.createElement("a");
+            const objectURL = URL.createObjectURL(blob);
+
+            a.href = objectURL;
+            a.download = `image-${index + 1}.jpg`;
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+
+            URL.revokeObjectURL(objectURL);
+        })
+        .catch(err => console.log("Download failed:", err));
+}
+
+// 🔹 download all images
+function downloadAll() {
+    images.forEach((url, i) => {
+        setTimeout(() => downloadImage(url, i), i * 500);
+    });
+}
+</script>
+
+
+</body></html>
